@@ -25,6 +25,32 @@ body{margin:0;background:#000;font-family:Montserrat,sans-serif;overflow-x:clip}
 <style>@media(max-width:700px){.br{display:none}}</style>
 </head>
 <body>
+<!-- HEADER MENU -->
+<style>
+.my-pill-menu{position:fixed;top:22px;left:50%;transform:translateX(-50%);z-index:9999;display:inline-flex;align-items:center;justify-content:center;background-color:#1f1f1f;border:1px solid rgba(255,255,255,.15);width:44px;height:44px;border-radius:50px;cursor:pointer;overflow:hidden;transition:all .35s ease;box-shadow:0 4px 15px rgba(0,0,0,.3)}
+.my-pill-menu .pill-lines{display:flex;flex-direction:column;align-items:flex-end;gap:3.5px}
+.my-pill-menu .pill-lines span{display:block;height:2px;background-color:#fff;border-radius:2px}
+.my-pill-menu .pill-lines span:nth-child(1){width:12px}
+.my-pill-menu .pill-lines span:nth-child(2){width:16px}
+.my-pill-menu .pill-lines span:nth-child(3){width:10px}
+.my-pill-menu .social-icons-box{display:none;align-items:center;gap:10px}
+.my-pill-menu .social-btn{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;color:#fff;text-decoration:none;transition:all .25s ease}
+.my-pill-menu .social-btn svg{width:17px;height:17px;fill:currentColor}
+.my-pill-menu .social-btn.wa:hover{background-color:#25D366;transform:scale(1.12);box-shadow:0 2px 8px rgba(37,211,102,.5)}
+.my-pill-menu .social-btn.li:hover{background-color:#0A66C2;transform:scale(1.12);box-shadow:0 2px 8px rgba(10,102,194,.5)}
+.my-pill-menu .social-btn.ig:hover{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);transform:scale(1.12);box-shadow:0 2px 8px rgba(214,36,159,.5)}
+.my-pill-menu:hover{width:148px;padding:0 12px;border-color:rgba(255,255,255,.35)}
+.my-pill-menu:hover .pill-lines{display:none}
+.my-pill-menu:hover .social-icons-box{display:flex}
+</style>
+<div class="my-pill-menu">
+<div class="pill-lines"><span></span><span></span><span></span></div>
+<div class="social-icons-box">
+<a href="https://wa.me/919815315929?text=Hello%20Jyoti" target="_blank" rel="noopener" class="social-btn wa" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.662 1.435 5.176L2 22l4.962-1.302A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg></a>
+<a href="https://www.linkedin.com/in/jyoti-bishnoi-753051420/" target="_blank" rel="noopener" class="social-btn li" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+<a href="https://www.instagram.com/itsjyotibishnoi2026/" target="_blank" rel="noopener" class="social-btn ig" title="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg></a>
+</div></div>
+
 
 <section id="hero-intro">
   <h1 id="hero-heading">Giving brands a look that speaks, and a <br class="br">story that stays.</h1>

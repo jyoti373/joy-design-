@@ -530,9 +530,16 @@ move();
 const section=document.querySelector('#shurity-selected-work');
 const track=section.querySelector('.sw-track'),panel=section.querySelector('.sw-panel'),wrap=section.querySelector('.sw-cards'),white=section.querySelector('.sw-white');
 const spots=[[-.34,-.30,14],[.02,-.38,-6],[.36,-.28,-16],[-.18,.02,5],[.20,.18,8],[-.36,.30,-14],[.04,.36,3],[.34,.08,-10]];
-const cards=['1481277542470-605612bd2d61','1497366754035-f200968a6e72','1494438639946-1ebd1d20bf85','1497366216548-37526070297c','1500530855697-b586d89ba3ee','1497366811353-6870744d04b2','1507238691740-187a5b1d37b8','1497366412874-3415097a27e7'].map(id=>{
+const cards=[
+ "Untitled Design (42).png",
+ "Untitled Design (43).png",
+ "Eleanor Collections on a Sunlit Tablet.png",
+ "Untitled Design (45).png",
+ "Untitled Design (46).png",
+ "Untitled Design (47).png",
+ "Untitled Design (48).png"].map(name=>{
   const card=document.createElement('div');card.className='sw-card';
-  card.style.backgroundImage='url("https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w=900&q=85")';
+  card.style.backgroundImage='url("'+name+'")';
   wrap.appendChild(card);return card;
 });
 const clamp=v=>Math.max(0,Math.min(1,v)),smooth=t=>t*t*(3-2*t);
@@ -638,14 +645,13 @@ requestAnimationFrame(function frame(t){acc+=Math.max(0,Math.min(.05,(t-prev)/10
 (function(){
 /* Apni project images ke URL yahan daalo */
 const images=[
- "https://images.unsplash.com/photo-1481277542470-605612bd2d61?w=700",
- "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700",
- "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700",
- "https://images.unsplash.com/photo-1497366216548-37526070297c?w=700",
- "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700",
- "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=700",
- "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=700",
- "https://images.unsplash.com/photo-1497366412874-3415097a27e7?w=700"];
+ "Untitled Design (42).png",
+ "Untitled Design (43).png",
+ "Eleanor Collections on a Sunlit Tablet.png",
+ "Untitled Design (45).png",
+ "Untitled Design (46).png",
+ "Untitled Design (47).png",
+ "Untitled Design (48).png"];
 const main=document.getElementById('main-website');
 const shots=images.map(u=>{
   const d=document.createElement('div');
@@ -662,8 +668,6 @@ const shots=images.map(u=>{
   requestAnimationFrame(spin);
 })();
 })();
-</script>
- 
 </script>
 </body>
 </html>

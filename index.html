@@ -688,77 +688,62 @@ read();
 })();
 </script>
 </div>
-<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<!-- JOY DESIGN FOOTER (start) -->
 <style>
-#jd-hero{box-sizing:border-box;width:100vw;margin-left:calc(50% - 50vw);min-height:640px;background:#0e0e0e;color:#fff;font-family:'Gilda Display',Georgia,serif;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:48px max(5%, calc((100vw - 1140px) / 2));overflow:hidden}
-#jd-hero .jd-text{flex:1 1 480px}
-#jd-hero .jd-logo{font-size:30px}
-#jd-hero .jd-logo span{font-family:Caveat,cursive;font-size:38px}
-#jd-hero h1{font-family:'Gilda Display',Georgia,serif!important;font-size:50px!important;font-weight:400!important;line-height:1.15!important;color:#fff!important;text-transform:uppercase;margin:28px 0 36px!important}
-#jd-hero a.jd-btn{display:inline-block;background:#fff;color:#0e0e0e!important;text-decoration:none!important;font-size:18px;padding:13px 28px;border-radius:99px}
-#jd-hero a.jd-btn:focus-visible{outline:3px solid #9cf;outline-offset:4px}
-#jd-hero svg{flex:0 1 400px;width:100%;height:auto;max-height:560px;overflow:visible;touch-action:none;cursor:grab;user-select:none}
+#jd-footer{position:relative;width:100vw;margin-left:calc(50% - 50vw);min-height:100vh;display:flex;overflow:hidden;background:#000;color:#f7f3e8;font-family:Montserrat,sans-serif}
+#jd-footer *{box-sizing:border-box;margin:0;padding:0}
+#jd-footer .ps-wrap{width:100%;display:flex;flex-direction:column;padding:0 6%}
+#jd-footer .ps-info{flex:1;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-content:center;align-items:center;padding:80px 0 48px}
+#jd-footer h2{font:400 clamp(34px,4.2vw,80px)/1.2 'Gilda Display',serif}
+#jd-footer small{display:block;margin-top:20px;font-size:clamp(14px,1.1vw,18px);font-weight:300;color:#bdbab1}
+#jd-footer .ps-social{display:flex;gap:14px}
+#jd-footer .ps-social a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#fdf9ee;color:#111;transition:translate .25s,background .25s}
+#jd-footer .ps-social a:hover{translate:0 -6px;background:#a9c29b}
+#jd-footer .ps-social a:focus-visible{outline:2px solid #a9c29b;outline-offset:3px}
+#jd-footer .ps-social svg{width:24px;height:24px}
+#jd-footer .ps-mark{display:block;width:100%;height:auto;overflow:visible;margin-bottom:2vw}
+#jd-footer.wait h2,#jd-footer.wait small,#jd-footer.wait a,#jd-footer.wait tspan{opacity:0}
+#jd-footer.in h2,#jd-footer.in small,#jd-footer.in a{animation:jdf-up .9s ease backwards}
+#jd-footer.in small{animation-delay:.2s}
+#jd-footer.in a:nth-child(1){animation-delay:.35s}#jd-footer.in a:nth-child(2){animation-delay:.5s}#jd-footer.in a:nth-child(3){animation-delay:.65s}
+#jd-footer.in tspan{animation:jdf-show .8s ease backwards;animation-delay:calc(.4s + var(--i)*.09s)}
+@keyframes jdf-up{from{opacity:0;transform:translateY(40px)}}
+@keyframes jdf-show{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){#jd-footer *{animation:none!important}}
 </style>
-<div id="jd-hero">
-<div class="jd-text"><div class="jd-logo">Joy <span>Design</span><sup>©</sup></div><h1>Let’s get started</h1>
-<a class="jd-btn" href="https://wa.me/919815315929" target="_blank" rel="noopener">Contact me →</a></div>
-<svg viewBox="0 0 300 420" role="img" aria-label="Metal keyring with a spinning dot globe, touch to swing">
-<defs><linearGradient id="jd-s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#8b8f94"/><stop offset=".45" stop-color="#f4f6f8"/><stop offset=".65" stop-color="#4d5157"/><stop offset=".82" stop-color="#d9dde1"/><stop offset="1" stop-color="#6a6e73"/></linearGradient>
-<radialGradient id="jd-b" cx=".35" cy=".3" r=".75"><stop stop-color="#fff"/><stop offset=".45" stop-color="#b9bcc0"/><stop offset="1" stop-color="#3c3f44"/></radialGradient></defs>
-<g id="jd-ring" fill="none">
-<circle cx="150" cy="70" r="52" stroke="#2b2d30" stroke-width="12"/><circle cx="150" cy="70" r="52" stroke="url(#jd-s)" stroke-width="10"/>
-<circle cx="152" cy="73" r="51" stroke="#222" stroke-width="5" stroke-dasharray="285 36" opacity=".55"/><circle cx="152" cy="73" r="51" stroke="url(#jd-s)" stroke-width="3.5" stroke-dasharray="285 36"/>
-<path d="M108 50A47 47 0 0 1 140 24M188 103A50 50 0 0 0 200 82" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
-<g id="jd-chain" fill="none"></g><g id="jd-globe"></g></svg>
-</div>
+<footer id="jd-footer">
+  <div class="ps-wrap">
+    <div class="ps-info">
+      <div>
+        <h2>Let’s get started</h2>
+        <small>© 2026 Joy Design. All rights reserved.</small>
+      </div>
+      <nav class="ps-social" aria-label="Social media"><a href="https://www.linkedin.com/in/jyoti-bishnoi-753051420/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9h4v12H4zM6 3a2.3 2.3 0 110 4.6A2.3 2.3 0 016 3zm4 6h3.8v1.7c.6-1 1.9-2 3.8-2 3 0 3.4 2 3.4 4.6V21h-4v-6.8c0-1.3 0-2.6-1.5-2.6s-1.5 1.2-1.5 2.5V21h-4z"/></svg></a><a href="https://www.instagram.com/itsjyotibishnoi2026/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.4" fill="currentColor"/></svg></a><a href="https://wa.me/919815315929" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21l1.4-4.6A9 9 0 117.7 19.6z"/><path fill="currentColor" d="M8.6 7.5l1.6-.2 1 2.4-.9 1c.8 1.6 1.9 2.7 3.6 3.500l1-1.1 2.3 1.1c0 1.500-1.100 2.300-2.400 2.300-3.200-.3-6.900-4-7.100-6.800 0-1 .4-1.700.9-2.200z"/></svg></a></nav>
+    </div>
+
+    <svg class="ps-mark" viewBox="0 0 1000 265" aria-hidden="true">
+      <defs>
+        <linearGradient id="jdf-fade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".17"/>
+          <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
+        </linearGradient>
+      </defs>
+      <text x="0" y="205" textLength="1000" lengthAdjust="spacingAndGlyphs" font-family="Montserrat,sans-serif" font-weight="600" font-size="250" fill="url(#jdf-fade)"><tspan style="--i:0">J</tspan><tspan style="--i:1">o</tspan><tspan style="--i:2">y</tspan><tspan style="--i:3">&#160;</tspan><tspan style="--i:4">D</tspan><tspan style="--i:5">e</tspan><tspan style="--i:6">s</tspan><tspan style="--i:7">i</tspan><tspan style="--i:8">g</tspan><tspan style="--i:9">n</tspan></text>
+    </svg>
+  </div>
+</footer>
 <script>
 (function(){
-const svg=document.querySelector('#jd-hero svg'),ring=document.getElementById('jd-ring'),NS='http://www.w3.org/2000/svg';
-const mk=(p,t)=>p.appendChild(document.createElementNS(NS,t));
-const set=(e,o)=>{for(const k in o)e.setAttribute(k,o[k])};
-const L=18,N=6,R=62,DT=1/240;
-const P=Array.from({length:N+1},(_,i)=>({x:150,y:122+i*L,ox:150,oy:122+i*L}));
-const links=P.slice(1).map((_,i)=>{const g=mk(document.getElementById('jd-chain'),'g'),w=i%2?3:14;
- for(const [c,s] of [['#222',6],['url(#jd-s)',4.5]])set(mk(g,'rect'),{x:-w/2,y:-L/2-4,width:w,height:L+8,rx:w/2,stroke:c,'stroke-width':s});return g});
-const f=(1+Math.sqrt(5))/2,unit=v=>{const l=Math.hypot(...v);return v.map(n=>n/l)};
-const V=[];for(const a of[-1,1])for(const b of[-f,f])V.push(unit([0,a,b]),unit([a,b,0]),unit([b,0,a]));
-const near=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);
-for(let i=0;i<12;i++)for(let j=i+1;j<12;j++)if(near(V[i],V[j])<1.1)V.push(unit(V[i].map((n,k)=>n+V[j][k])));
-const gl=document.getElementById('jd-globe'),E=[];
-V.forEach((a,i)=>V.forEach((b,j)=>{if(j>i&&near(a,b)<.66)E.push([i,j,mk(gl,'line')])}));
-const D=V.map(()=>{const c=mk(gl,'circle');set(c,{fill:'url(#jd-b)'});return c});
-let spin=0,sv=0,held=false,m=null,ra=0,rv=0;
-const pt=e=>new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
-const center=()=>{const a=P[N-1],b=P[N],d=Math.hypot(b.x-a.x,b.y-a.y)||1;return{x:b.x+(b.x-a.x)/d*R,y:b.y+(b.y-a.y)/d*R}};
-svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);m=pt(e);const c=center();
- held=Math.hypot(m.x-c.x,m.y-c.y)<R+25;const k=m.x<c.x?1:-1;
- for(let i=1;i<=N;i++)P[i].ox-=k*1.8*i/N;rv+=k*1.8;sv+=k*.06});
-svg.addEventListener('pointermove',e=>{const p=pt(e);if(m&&e.buttons){const dx=Math.max(-30,Math.min(30,p.x-m.x)),c=center();
- if(held||Math.hypot(p.x-c.x,p.y-c.y)<R){sv+=dx*.0012;if(!held){P[N].ox-=dx*.03;rv+=dx*.008}}}m=p});
-['pointerup','pointercancel'].forEach(t=>svg.addEventListener(t,()=>held=false));
-function step(){
- rv+=(-40*ra-1.6*rv+(P[1].x-P[0].x)*.15)*DT;ra+=rv*DT;
- P[0].x=150-104*Math.sin(ra);P[0].y=18+104*Math.cos(ra);
- for(let i=1;i<=N;i++){const p=P[i],vx=(p.x-p.ox)*.997,vy=(p.y-p.oy)*.997;p.ox=p.x;p.oy=p.y;p.x+=vx;p.y+=vy+3000*DT*DT}
- if(held){P[N].x+=(Math.max(70,Math.min(230,m.x))-P[N].x)*.08;P[N].y+=(m.y-R-P[N].y)*.08}
- for(let k=0;k<12;k++)for(let i=1;i<=N;i++){const a=P[i-1],b=P[i],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,q=(d-L)/d,wa=i==1?0:i==N?.8:.5,wb=i==1?1:i==N?.2:.5;
-  a.x+=dx*q*wa;a.y+=dy*q*wa;b.x-=dx*q*wb;b.y-=dy*q*wb}
-}
-function draw(){
- set(ring,{transform:`rotate(${ra*180/Math.PI} 150 18)`});
- links.forEach((g,i)=>{const a=P[i],b=P[i+1];set(g,{transform:`translate(${(a.x+b.x)/2} ${(a.y+b.y)/2}) rotate(${-Math.atan2(b.x-a.x,b.y-a.y)*180/Math.PI})`})});
- sv*=.985;spin+=sv;
- const o=center(),c=Math.cos(spin),s=Math.sin(spin),tc=Math.cos(.4),ts=Math.sin(.4);
- const Q=V.map(([x,y,z])=>{const X=x*c+z*s,Z=z*c-x*s,Y=y*tc-Z*ts,d=y*ts+Z*tc;return[o.x+X*R,o.y+Y*R,d]});
- E.forEach(([i,j,l])=>{const a=Q[i],b=Q[j],d=(a[2]+b[2])/2;set(l,{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:'#c9ccd0','stroke-width':.6+Math.max(0,d)*.4,'stroke-opacity':.4+d*.3})});
- Q.forEach(([x,y,d],i)=>set(D[i],{cx:x,cy:y,r:(i<12?3.8:2.4)*(1+d*.3),opacity:.7+d*.3}));
-}
-let prev=performance.now(),acc=0;
-requestAnimationFrame(function frame(t){acc+=Math.max(0,Math.min(.05,(t-prev)/1000));prev=t;while(acc>=DT){step();acc-=DT}draw();requestAnimationFrame(frame)});
+  var f=document.getElementById('jd-footer');
+  var old=document.getElementById('jd-hero');
+  if(old) old.replaceWith(f);
+  f.classList.add('wait');
+  new IntersectionObserver(function(e,o){
+    if(e[0].isIntersecting){f.classList.replace('wait','in');o.disconnect();}
+  },{threshold:.3}).observe(f);
 })();
 </script>
-</div>
-
+<!-- JOY DESIGN FOOTER (end) -->
 
 
 

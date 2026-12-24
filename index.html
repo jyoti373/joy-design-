@@ -663,5 +663,27 @@ const shots=images.map(u=>{
 })();
 })();
 </script>
+  <script>
+(function(){
+  /* SIRF YE LINE BADLO: USERNAME aur REPO apna likho */
+  const BASE = "https://raw.githubusercontent.com/USERNAME/REPO/main/";
+
+  const files = [
+    "Untitled Design (42).png",
+    "Untitled Design (43).png",
+    "Eleanor Collections on a Sunlit Tablet.png",
+    "Untitled Design (45).png",
+    "Untitled Design (46).png",
+    "Untitled Design (47).png",
+    "Untitled Design (48).png"
+  ];
+
+  ['#main-website .shot', '#shurity-selected-work .sw-card'].forEach(function(selector){
+    document.querySelectorAll(selector).forEach(function(el, i){
+      el.style.backgroundImage = 'url("' + BASE + encodeURIComponent(files[i % files.length]) + '")';
+    });
+  });
+})();
+</script>
 </body>
 </html>
